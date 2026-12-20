@@ -1,0 +1,52 @@
+.jaa-ai-billing {
+  max-width: 44em;
+
+  .jaa-ai-billing-intro {
+    color: var(--primary-medium);
+    margin-bottom: 1em;
+  }
+
+  .jaa-ai-billing-card {
+    border: 1px solid var(--primary-low);
+    border-radius: 0.5em;
+    padding: 1.25em 1.5em;
+  }
+
+  .jaa-ai-billing-due-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1em;
+  }
+
+  .jaa-ai-billing-due-label {
+    font-weight: 700;
+    font-size: var(--font-up-1);
+  }
+
+  .jaa-ai-billing-due-amount {
+    font-weight: 700;
+    font-size: var(--font-up-4);
+  }
+
+  .jaa-ai-billing-meta {
+    display: flex;
+    gap: 1.5em;
+    color: var(--primary-medium);
+    margin: 0.5em 0 1em;
+    font-size: var(--font-down-1);
+  }
+
+  .jaa-ai-billing-note {
+    color: var(--primary-medium);
+    margin: 0.5em 0 1em;
+  }
+
+  .jaa-ai-billing-pay {
+    margin-top: 0.5em;
+  }
+
+  .alert {
+    margin-bottom: 1em;
+  }
+}

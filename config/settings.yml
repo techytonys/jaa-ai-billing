@@ -1,0 +1,14 @@
+plugins:
+  jaa_ai_billing_enabled:
+    default: true
+    client: true
+  jaa_ai_pause_threshold_usd:
+    default: "5.00"
+    client: false
+  jaa_ai_billing_endpoint:
+    default: "https://rqesrbingluxyludjtrh.supabase.co/functions/v1/forum-ai-pay"
+    client: false
+  jaa_ai_billing_secret:
+    default: ""
+    client: false
+    secret: true

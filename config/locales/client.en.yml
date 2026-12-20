@@ -1,0 +1,17 @@
+en:
+  js:
+    jaa_ai_billing:
+      navigation: "AI Usage"
+      title: "AI Usage"
+      intro: "The AI writing helper in the composer runs on Muse Wonder. Each use is billed at its actual cost plus 50%, and the balance accrues here until you pay it."
+      due_label: "AI usage due"
+      uses_label: "AI helper uses"
+      tokens_label: "Tokens used"
+      pay_button: "Pay"
+      paying: "Opening secure checkout…"
+      no_balance: "You have no AI usage balance. When you use the AI helper, the cost of each use will appear here."
+      below_minimum: "This balance is under Stripe's $0.50 minimum charge, so it can't be paid yet. It keeps accruing, and the Pay button unlocks once it reaches $0.50."
+      paused_notice: "Your unpaid balance is over the pause limit, so the AI helper is paused for your account. Pay the balance to switch it back on."
+      paid_title: "Payment complete"
+      paid_body: "Thank you — your AI usage payment went through and your balance is clear. A receipt was emailed to you."
+      verify_failed: "We couldn't confirm that payment yet. If you completed checkout, give it a moment and reload this page."

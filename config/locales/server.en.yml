@@ -1,0 +1,9 @@
+en:
+  site_settings:
+    jaa_ai_billing_enabled: "Enable forum AI usage billing (balance page, Stripe checkout, unpaid-balance pause)."
+    jaa_ai_pause_threshold_usd: "Unpaid AI usage balance (USD) above which the AI helper pauses for that member. Default 5.00."
+    jaa_ai_billing_endpoint: "forum-ai-pay Supabase edge function URL used for checkout and payment verification."
+    jaa_ai_billing_secret: "Shared secret for the forum-ai-pay edge function (x-forum-secret). Lives only here and in Supabase secrets."
+  jaa_ai_billing:
+    errors:
+      paused: "AI help is paused — your unpaid AI usage balance is over %{threshold}. Pay it from your account preferences (AI Usage) to resume."
